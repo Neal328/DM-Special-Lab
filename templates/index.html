@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Resume-Job Matcher</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎯 Smart Resume-Job Matcher</h1>
+            <p class="subtitle">Intelligent Document Analysis using Enhanced TF-IDF</p>
+            <nav>
+                <a href="/">Home</a>
+                <a href="/about">About the Algorithm</a>
+            </nav>
+        </header>
+
+        <main>
+            <div class="upload-section">
+                <h2>Upload Documents</h2>
+                
+                <form id="uploadForm" enctype="multipart/form-data">
+                    <div class="form-group">
+                        <label for="jobDescription">
+                            <strong>1. Job Description</strong>
+                            <span class="format-info">(Upload 1 file: .txt, .pdf, or .docx)</span>
+                        </label>
+                        <input type="file" id="jobDescription" name="job_description" accept=".txt,.pdf,.docx" required>
+                        <div class="file-preview" id="jobPreview"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="resumes">
+                            <strong>2. Resumes to Analyze</strong>
+                            <span class="format-info">(Upload multiple files: .txt, .pdf, or .docx)</span>
+                        </label>
+                        <input type="file" id="resumes" name="resumes" accept=".txt,.pdf,.docx" multiple required>
+                        <div class="file-preview" id="resumePreview"></div>
+                    </div>
+
+                    <button type="submit" class="btn-primary" id="analyzeBtn">
+                        🔍 Analyze Resumes
+                    </button>
+                </form>
+            </div>
+
+            <div id="loadingSection" class="loading-section" style="display: none;">
+                <div class="loader"></div>
+                <p>Analyzing documents with enhanced TF-IDF algorithm...</p>
+                <ul class="processing-steps">
+                    <li>✓ Parsing documents</li>
+                    <li>✓ Building TF-IDF vectors</li>
+                    <li>✓ Computing similarity scores</li>
+                    <li>✓ Analyzing skills match</li>
+                    <li>✓ Evaluating experience & education</li>
+                    <li>✓ Generating recommendations</li>
+                </ul>
+            </div>
+
+            <div id="resultsSection" class="results-section" style="display: none;">
+                <h2>Analysis Results</h2>
+                
+                <div class="summary-box" id="summaryBox">
+                    <!-- Summary will be inserted here -->
+                </div>
+
+                <div class="results-container" id="resultsContainer">
+                    <!-- Results will be inserted here -->
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 Smart Resume Matcher | ML Document Analysis Project</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
