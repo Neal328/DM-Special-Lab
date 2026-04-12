@@ -1,0 +1,20 @@
+Name: John Doe
+Email: john.doe@example.com
+Title: Senior Software Engineer
+
+Professional Summary:
+Dynamic Software Engineer with over 6 years of experience in Python development. Expert at building scalable backend services using Flask and Django. Proven track record of leading teams and implementing DevOps practices using Docker and Kubernetes on AWS.
+
+Experience:
+- TechCorp (2020-Present): Senior Developer. Led the migration to Kubernetes. Managed 5 junior devs.
+- DevShop (2018-2020): Python Developer. Built APIs for internal tools. Improved SQL query performance by 40%.
+
+Skills:
+Languages: Python, JavaScript, SQL, C++
+Frameworks: Flask, Django, React, Node
+Tools: Git, Docker, Kubernetes, AWS, Jenkins, Jira
+Soft Skills: Leadership, Communication, Agile, Scrum
+
+Education:
+Master of Science in Computer Science (2018)
+Bachelor of Science in Information Technology (2016)

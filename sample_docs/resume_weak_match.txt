@@ -1,0 +1,20 @@
+Name: Jane Smith
+Email: jane.smith@example.com
+
+Objective:
+Hardworking Junior Web Developer looking for a starting role in a growth-oriented company.
+
+Skills:
+- HTML/CSS
+- Basic JavaScript
+- Java (1 year)
+- Microsoft Office
+- Communication
+
+Experience:
+- Intern at Local Biz (2023): Helped update their WordPress site.
+- Student Assistant: Managed files and data entry.
+
+Education:
+Senior High School Diploma
+Currently pursuing Bachelor of Science (Year 1)

@@ -1,0 +1,18 @@
+Job Title: Senior Python Developer
+Location: Remote / Manila
+Company: TechFlow Solutions
+
+About the Role:
+We are looking for a Senior Python Developer with 5+ years of experience in building scalable backend systems. You will be responsible for designing and implementing high-performance APIs and integrating Machine Learning models into our existing infrastructure.
+
+Key Requirements:
+- 5+ years of experience with Python (Django or Flask)
+- Strong knowledge of SQL and database optimization
+- Experience with Docker, Kubernetes, and AWS/GCP
+- Familiarity with JavaScript (React preferred) and Node.js
+- Experience with Git and CI/CD pipelines
+- Strong communication and leadership skills
+- Education: Bachelor's or Master's degree in Computer Science
+
+Must-have Skills: Python, Flask, Docker, Kubernetes, AWS, SQL, Git, Leadership, React, Node.
+Education: Bachelors or Masters.
